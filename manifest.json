@@ -1,0 +1,21 @@
+
+{
+  "name": "ExpenseFlow - Personal Expense Tracker",
+  "short_name": "ExpenseFlow",
+  "description": "Track your personal income and expenses",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08111f",
+  "theme_color": "#08111f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
+

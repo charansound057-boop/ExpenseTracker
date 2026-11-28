@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#08111f">
+</head>
+<body>
+
+<div class="app">
+  <header>
+    <div class="logo">Expense<span>Flow.</span></div>
+    <p>Personal Finance Dashboard</p>
+  </header>
+
+  <section class="balance-card">
+    <p>Total Balance</p>
+    <h1 id="balance">₹0</h1>
+    <div class="balance-row">
+      <div>
+        <span>Income</span>
+        <h3 id="income">₹0</h3>
+      </div>
+      <div>
+        <span>Expenses</span>
+        <h3 id="expense">₹0</h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="form-card">
+    <h2>Add Transaction</h2>
+    <form id="transactionForm">
+      <input id="title" type="text" placeholder="Transaction name" required>
+
+      <input id="amount" type="number" placeholder="Amount (₹)"
+        min="0.01" step="0.01" required>
+
+      <select id="type">
+        <option value="expense">Expense</option>
+        <option value="income">Income</option>
+      </select>
+
+      <select id="category">
+        <option>Food</option>
+        <option>Transport</option>
+        <option>Shopping</option>
+        <option>Education</option>
+        <option>Entertainment</option>
+        <option>Bills</option>
+        <option>Health</option>
+        <option>Salary</option>
+        <option>Other</option>
+      </select>
+
+      <input id="date" type="date" required>
+
+      <button type="submit">+ Add Transaction</button>
+    </form>
+  </section>
+
+  <section class="chart-card">
+    <h2>Expense Breakdown</h2>
+    <div class="pie-container">
+      <canvas id="pieChart"></canvas>
+    </div>
+    <div id="legend"></div>
+  </section>
+
+  <section class="chart-card">
+    <h2>Income vs Expenses</h2>
+    <canvas id="barChart"></canvas>
+  </section>
+
+  <section class="transactions-card">
+    <div class="section-title">
+      <h2>Recent Transactions</h2>
+      <button id="clearBtn" class="clear-btn">Clear All</button>
+    </div>
+    <div id="transactionList"></div>
+  </section>
+
+  <footer>Made with ❤️ | ExpenseFlow</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
